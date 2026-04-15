@@ -1,0 +1,40 @@
+.search-container {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-container input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+  transition: border-color 0.3s ease;
+}
+
+.search-container input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.output-label {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.output-label strong {
+  color: #d63384; /* Highlight the uppercase text */
+  word-break: break-all;
+}
+.search-container h2 {
+  color: #1c531f; /* A nice forest green */
+  margin-top: 0;
+  font-size: 1.5rem;
+  /* border-bottom: 2px solid #e8f5e9; */
+  padding-bottom: 10px;
+}

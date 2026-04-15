@@ -1,0 +1,44 @@
+.todo-container {
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border-left: 5px solid #ff4757;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.todo-title {
+  color: #2f3542;
+  margin-bottom: 15px;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #f1f2f6;
+  transition: background 0.2s;
+}
+
+.task-item:hover {
+  background-color: #f9f9f9;
+}
+
+.delete-btn {
+  background-color: #ff4757;
+  color: white;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.delete-btn:hover {
+  background-color: #ff6b81;
+}

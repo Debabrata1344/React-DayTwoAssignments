@@ -1,0 +1,22 @@
+.user-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  background: #e0e1e1;
+}
+
+.admin-border {
+  border: 2px solid #6200ee;
+  background: #f3e5f5;
+}
+
+.admin-badge {
+  display: inline-block;
+  background: #6200ee;
+  color: white;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  border-radius: 4px;
+  margin-top: 5px;
+}
